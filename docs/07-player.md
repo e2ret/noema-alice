@@ -4,7 +4,7 @@
 
 ## Установка патчей
 
-Пять патчей применяются по порядку в `~/quasard`:
+Шесть патчей применяются по порядку в `~/quasard`:
 
 | Патч | Добавляет |
 | --- | --- |
@@ -13,6 +13,7 @@
 | [apply_stream.py](https://github.com/e2ret/noema-alice/blob/main/bridge/apply_stream.py) | прокси радио `/_stream` |
 | [apply_restart.py](https://github.com/e2ret/noema-alice/blob/main/bridge/apply_restart.py) | перезапуск моста `/_restart` |
 | [apply_config.py](https://github.com/e2ret/noema-alice/blob/main/bridge/apply_config.py) | смена движков речи `/_config` |
+| [apply_llm.py](https://github.com/e2ret/noema-alice/blob/main/bridge/apply_llm.py) | локальный ИИ по слову «ИИ» (необязательно, [часть 13](13-llm.md)) |
 
 ```bash
 cd ~/quasard
@@ -21,6 +22,7 @@ cd ~/quasard
 .venv/bin/python apply_stream.py
 .venv/bin/python apply_restart.py
 .venv/bin/python apply_config.py
+.venv/bin/python apply_llm.py   # необязательно: нужен ещё обновлённый ha.py, см. часть 13
 systemctl restart alice-ha
 ```
 

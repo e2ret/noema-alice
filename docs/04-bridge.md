@@ -41,6 +41,7 @@ chmod 600 ha.env
 | `apply_stream.py` | прокси радио `/_stream` ([часть 7](07-player.md)) |
 | `apply_restart.py` | перезапуск моста `/_restart` ([часть 7](07-player.md)) |
 | `apply_config.py` | смена движков речи `/_config` ([часть 7](07-player.md)) |
+| `apply_llm.py` | локальный ИИ по слову «ИИ», необязательно ([часть 13](13-llm.md)) |
 | `config.toml` | порты 443 и 80, сертификаты lite-kit, `engine = "ha"` |
 | `ha.env.example` | переменные окружения |
 | `alice-ha.service` | systemd-юнит ([часть 6](06-service.md)) |

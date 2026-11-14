@@ -37,4 +37,4 @@ class NoemaAliceCoordinator(DataUpdateCoordinator[dict]):
         except Exception:  # noqa: BLE001
             pass
         return {"station": bool((j.get("connections") or {}).get(self.device_id)),
-                "tts": cfg.get("tts"), "stt": cfg.get("stt")}
+                "tts": cfg.get("tts"), "stt": cfg.get("stt"), "llm": cfg.get("llm")}
