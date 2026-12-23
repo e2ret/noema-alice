@@ -23,6 +23,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry, async_add_e
     async_add_entities([
         EngineSelect(coordinator, server, dev, "tts", "Движок речи"),
         EngineSelect(coordinator, server, dev, "stt", "Распознавание речи"),
+        EngineSelect(coordinator, server, dev, "agent", "Основной агент Assist", domain="conversation", off="Встроенный Assist"),
         EngineSelect(coordinator, server, dev, "llm", "Агент ИИ (слово «ИИ»)", domain="conversation", off=OFF),
     ])
 
